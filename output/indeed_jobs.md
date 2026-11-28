@@ -1,30 +1,28 @@
 # 🟦 Indeed — Mechanical Engineering Roles
-*Last updated: 2026-11-28 13:36 UTC*
+*Last updated: 2026-11-28 22:37 UTC*
 
-**4 new role(s)** since last run · 72 total in last 168h
+**4 new role(s)** since last run · 71 total in last 168h
 
-### [Maintenance Engineer (24 – 32 uur)](https://nl.indeed.com/viewjob?jk=e5fd363250a7a833) — Vector Maintenance Management
-- 📍 **Location:** Den Helder, NH, Netherlands
+### [Maintenance Engineer](https://nl.indeed.com/viewjob?jk=ba75a8596a5069b3) — Allseas
+- 📍 **Location:** Delft, ZH, Netherlands
 - **Work mode:** On-site
-- **Job type:** parttime
 - 🕒 **Posted:** 2026-11-27
 
-### [Mechanical Engineer](https://ae.indeed.com/viewjob?jk=bb57dda0fd7190b0) — The Icon Casa Properties
-- 📍 **Location:** Dubai, DU, United Arab Emirates
-- 💰 **Salary:** $6000–$8000/mo
-- **Work mode:** On-site
-- **Job type:** fulltime, contract
-- 🕒 **Posted:** 2026-11-28
-
-### [Senior MEP Design Engineer](https://ae.indeed.com/viewjob?jk=4913806bfa1f71cc) — Arco Turnkey Solutions Contracting L.L.C
-- 📍 **Location:** Dubai, DU, United Arab Emirates
-- 💰 **Salary:** $4600–$17k/mo
+### [Keiron Technologies: Senior Mechanical Designer](https://nl.indeed.com/viewjob?jk=7a444aab91e4c4fb) — HightechXL
+- 📍 **Location:** Eindhoven, NB, Netherlands
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-11-24
 
-### [AI Native Creative Director](https://ae.indeed.com/viewjob?jk=e24b6b9f2472ad62) — Paradox Group
+### [Senior Mechanical Engineer – Design & Supervision](https://ae.indeed.com/viewjob?jk=05a584bb84f3054d) — Imperium Group
 - 📍 **Location:** Dubai, DU, United Arab Emirates
+- 💰 **Salary:** $10k–$15k/mo
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-11-28
+
+### [Senior Electrical Design Engineer](https://ae.indeed.com/viewjob?jk=51dfbf7f5ee90cf8) — ARCCO Group of Companies
+- 📍 **Location:** Dubai, DU, United Arab Emirates
+- 💰 **Salary:** $1/mo
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-11-27
