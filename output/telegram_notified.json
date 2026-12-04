@@ -981,9 +981,9 @@
   "last_run": {
     "source_file": "indeed_jobs.json",
     "min_fit": 0.0,
-    "discovered": 7,
+    "discovered": 16,
     "duplicate": 0,
-    "geography": 5,
+    "geography": 14,
     "remote": 0,
     "restricted": 0,
     "language": 0,
