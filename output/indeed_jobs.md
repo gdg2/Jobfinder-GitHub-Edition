@@ -1,146 +1,174 @@
 # 🟦 Indeed — Mechanical Engineering Roles
-*Last updated: 2026-12-10 20:13 UTC*
+*Last updated: 2026-12-11 21:25 UTC*
 
-**24 new role(s)** since last run · 79 total in last 168h
+**28 new role(s)** since last run · 85 total in last 168h
 
-### [Mechanical Engineer](https://nl.indeed.com/viewjob?jk=3ee559d3556ca71d) — TMC
-- 📍 **Location:** Hengelo OV, OV, Netherlands
+### [Junior Mechanical Engineer](https://nl.indeed.com/viewjob?jk=c9f5aea3f0d814b0) — Bilfinger NL
+- 📍 **Location:** Schiedam, ZH, Netherlands
 - **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-10
+- 🕒 **Posted:** 2026-12-11
 
-### [Maintenance Engineer mechanical HFR (1)](https://nl.indeed.com/viewjob?jk=d05e00cbfb573c82) — NRGPALLAS
-- 📍 **Location:** Petten, NH, Netherlands
-- 💰 **Salary:** $5000–$6000/mo
+### [Principal Mechanical Engineer](https://nl.indeed.com/viewjob?jk=efa8627c1ca74f9a) — McDermott
+- 📍 **Location:** Den Haag, ZH, Netherlands
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-10
+- 🕒 **Posted:** 2026-12-11
 
-### [Mechanical Engineer](https://nl.indeed.com/viewjob?jk=e147f2ee7ab5e56e) — TMC
+### [Junior Mechanical Engineer](https://nl.indeed.com/viewjob?jk=535b17270ed4b062) — Bilfinger
+- 📍 **Location:** Schiedam, ZH, Netherlands
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-11
+
+### [Junior mechanical engineer](https://nl.indeed.com/viewjob?jk=41c0e49b3a5e42a2) — Qetis
+- 📍 **Location:** Dwingeloo, DR, Netherlands
+- 💰 **Salary:** $3300–$4500/mo
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-11
+
+### [Mechanical Designer](https://nl.indeed.com/viewjob?jk=f3e82a273c412271) — Sioux Technologies
 - 📍 **Location:** Eindhoven, NB, Netherlands
 - **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-10
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-11
 
-### [Mechanical Engineer HVAC - Building Services](https://nl.indeed.com/viewjob?jk=c6010acf31ee77c4) — Arup
-- 📍 **Location:** Amsterdam, NH, Netherlands
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-10
-
-### [Mechanical Design Engineer - Nozzles](https://nl.indeed.com/viewjob?jk=a70a0095faae0676) — Damen
-- 📍 **Location:** ZH, Netherlands
+### [Mechanical Engineer](https://nl.indeed.com/viewjob?jk=aeecfb00a1596b6e) — Ropeblock
+- 📍 **Location:** Oldenzaal, OV, Netherlands
+- 💰 **Salary:** $3056.58–$4278.69/mo
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-10
+- 🕒 **Posted:** 2026-12-11
 
-### [mechanical CAD engineer fluid systems](https://nl.indeed.com/viewjob?jk=f567f0ddf741f75a) — Demcon
-- 📍 **Location:** Enschede, OV, Netherlands
+### [Manufacturing Engineer](https://nl.indeed.com/viewjob?jk=0dfa8b7579b08044) — TMC
+- 📍 **Location:** Eindhoven, NB, Netherlands
 - **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-10
+- 🕒 **Posted:** 2026-12-11
 
-### [Mechanical Design Engineer](https://nl.indeed.com/viewjob?jk=24fad8734f21f81e) — Nebius
-- 📍 **Location:** Amsterdam, NH, Netherlands
+### [Manufacturing Engineer - CAM (Hoogeveen, 32 - 40 uur)](https://nl.indeed.com/viewjob?jk=d1dc19e4abcb159f) — GKN Aerospace
+- 📍 **Location:** Hoogeveen, DR, Netherlands
 - **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-09
+- **Job type:** parttime, fulltime
+- 🕒 **Posted:** 2026-12-11
 
-### [Lead Mechanical Engineer](https://nl.indeed.com/viewjob?jk=32bda5b8f5f88229) — Nouryon
-- 📍 **Location:** Delfzijl, GR, Netherlands
-- 💰 **Salary:** $63k–$90k/yr
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-09
-
-### [Senior Layout and Mechanical Project Engineer](https://nl.indeed.com/viewjob?jk=20612a15da3e6845) — Vanderlande Industries
-- 📍 **Location:** Veghel, NB, Netherlands
+### [Maintenance Engineer / Onderhoudsmonteur (fulltime)](https://nl.indeed.com/viewjob?jk=8826a3453fe7de60) — Minivalve International B.V.
+- 📍 **Location:** Oldenzaal, OV, Netherlands
+- 💰 **Salary:** $3450–$4300/mo
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-10
+- 🕒 **Posted:** 2026-12-11
 
-### [Mechanical Engineer](https://nl.indeed.com/viewjob?jk=ff93035b86e043c7) — Cezanne HR
-- 📍 **Location:** Wijchen, GE, Netherlands
+### [Process Engineer](https://nl.indeed.com/viewjob?jk=a94a2d38c3dc08d1) — TMC
+- 📍 **Location:** Boxmeer, NB, Netherlands
 - **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-10
+- 🕒 **Posted:** 2026-12-11
 
-### [Mechanical Engineer - Service](https://nl.indeed.com/viewjob?jk=f1d7459c00b9613a) — Cezanne HR
-- 📍 **Location:** Wijchen, GE, Netherlands
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-10
-
-### [Mechanical Engineer – Machinebouw](https://nl.indeed.com/viewjob?jk=25e369e6dd9625ec) — VGI Groep
-- 📍 **Location:** Hapert, NB, Netherlands
-- 💰 **Salary:** $3200–$4500/mo
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-10
-
-### [Junior Mechanical Engineer, Server Hardware (Early Talent)](https://nl.indeed.com/viewjob?jk=1c85ff3d589e2a69) — Nebius Early Talent Program Roles
-- 📍 **Location:** Amsterdam, NH, Netherlands
-- **Work mode:** On-site
-- **Job type:** internship
-- 🕒 **Posted:** 2026-12-09
-
-### [Senior Engineer I, Mechanical Engineering](https://nl.indeed.com/viewjob?jk=df522c105a2ed0d2) — ASM
-- 📍 **Location:** Almere, FL, Netherlands
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-09
-
-### [Senior Engineer II, Mechanical Engineering](https://nl.indeed.com/viewjob?jk=e82b77823bc5d666) — ASM
-- 📍 **Location:** Almere, FL, Netherlands
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-09
-
-### [Manufacturing Engineering Manager - Computer Aided Machining Processes](https://nl.indeed.com/viewjob?jk=299f63f8dd654024) — GKN Aerospace
-- 📍 **Location:** Papendrecht, ZH, Netherlands
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-10
-
-### [AutoCAD/Cadmatic Tekenaar Mechanical Engineering](https://nl.indeed.com/viewjob?jk=07de2321b4dd0a9d) — Royal Hakvoort Shipyard
-- 📍 **Location:** Monnickendam, NH, Netherlands
-- 💰 **Salary:** $2498.33–$4498.33/mo
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-10
-
-### [BMS Design Engineer](https://nl.indeed.com/viewjob?jk=399c2f5aafef2538) — Nebius
+### [Senior Process Engineer (Technology)](https://nl.indeed.com/viewjob?jk=5f226a48df9f7c0f) — Avantium
 - 📍 **Location:** Amsterdam, NH, Netherlands
 - **Work mode:** On-site
 - 🕒 **Posted:** 2026-12-09
 
-### [Process Engineer](https://nl.indeed.com/viewjob?jk=83f27f46e5af50d6) — GROUPE SAUR
+### [Research Engineer / Process Engineer – Plastic Recycling](https://nl.indeed.com/viewjob?jk=9ec55c3ed5d98d9c) — Nationaal Testcentrum Circulaire Plastics
 - 📍 **Location:** Heerenveen, FR, Netherlands
-- 💰 **Salary:** $4000–$5700/mo
 - **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-10
+- 🕒 **Posted:** 2026-12-07
 
-### [MECHANICAL PROJECT ENGINEER-Mid](https://ae.indeed.com/viewjob?jk=e001b1e57b224fda) — Oxypro Electromechanical Contractors
+### [Maintenance Engineer](https://nl.indeed.com/viewjob?jk=ea069924ff496a44) — Brabant Water
+- 📍 **Location:** NB, Netherlands
+- 💰 **Salary:** $5291–$6111/mo
+- **Work mode:** On-site
+- **Job type:** parttime, fulltime
+- 🕒 **Posted:** 2026-12-11
+
+### [Maintenance Engineer](https://nl.indeed.com/viewjob?jk=eddb1f8e88611918) — de Efteling
+- 📍 **Location:** Kaatsheuvel, NB, Netherlands
+- 💰 **Salary:** $3830–$5763/mo
+- **Work mode:** On-site
+- **Job type:** parttime
+- 🕒 **Posted:** 2026-12-11
+
+### [Mechanical Engineer](https://ae.indeed.com/viewjob?jk=61c94990d4859acb) — BIN SHABIB GROUP
 - 📍 **Location:** Dubai, DU, United Arab Emirates
 - **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-10
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-11
 
-### [Mechanical Engineer](https://ae.indeed.com/viewjob?jk=11916c1c6721c6d2) — Trilines Contracting
+### [Mechanical Engineer](https://ae.indeed.com/viewjob?jk=18d0ba1447ef135b) — Swaad Station Restaurant
+- 📍 **Location:** Dubai, DU, United Arab Emirates
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-11
+
+### [Site Mechanical Engineer](https://ae.indeed.com/viewjob?jk=62f36a0376d0d6a9) — BH.NS Engineering Consultants
+- 📍 **Location:** Dubai, DU, United Arab Emirates
+- 💰 **Salary:** $10k–$16k/mo
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-11
+
+### [Mechanical Engineer](https://ae.indeed.com/viewjob?jk=7133288f4012c635) — Trioxygen Technical Services LLC
+- 📍 **Location:** Dubai, DU, United Arab Emirates
+- 💰 **Salary:** $5000–$6000/mo
+- **Work mode:** On-site
+- **Job type:** contract
+- 🕒 **Posted:** 2026-12-11
+
+### [Mechanical Design Engineer](https://ae.indeed.com/viewjob?jk=5237874393e31cdb) — CP Pumps & Systems FZE
+- 📍 **Location:** Jebel Ali Freezone, DU, United Arab Emirates
+- 💰 **Salary:** $8000–$12k/mo
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-11
+
+### [Mechanical Engineer](https://ae.indeed.com/viewjob?jk=0b5363c45d3f9f1d) — SAMANCO LLC
 - 📍 **Location:** Dubai, DU, United Arab Emirates
 - 💰 **Salary:** $4000–$6000/mo
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-10
+- 🕒 **Posted:** 2026-12-11
 
-### [Installation Mechatronics Engineer](https://ae.indeed.com/viewjob?jk=4db0dc8dfb20fc95) — Rayqube
+### [Mechanical Engineer – GRP Tank Installation (Domestic & Fire Water Tanks)](https://ae.indeed.com/viewjob?jk=42454c15fe1cbd47) — BIN SHABIB GROUP
 - 📍 **Location:** Dubai, DU, United Arab Emirates
-- 💰 **Salary:** $4000–$6000/mo
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-10
+- 🕒 **Posted:** 2026-12-11
 
-### [Head of Mechanical Design](https://ae.indeed.com/viewjob?jk=f9ec24d3b2089bf9) — Moonwalk DC
+### [Electromechanical Engineer](https://ae.indeed.com/viewjob?jk=c035c80f34b85dff) — BIN SHABIB GROUP
 - 📍 **Location:** Dubai, DU, United Arab Emirates
-- 💰 **Salary:** $25k–$30k/mo
 - **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-10
-
-### [HVAC Engineer](https://ae.indeed.com/viewjob?jk=c1f61d2e11a852e8) — Rem House
-- 📍 **Location:** Dubai, DU, United Arab Emirates
-- 💰 **Salary:** $12k–$18k/mo
-- **Work mode:** Remote in-state eligible
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-10
+- 🕒 **Posted:** 2026-12-11
+
+### [Senior Mechanical Engineer](https://ae.indeed.com/viewjob?jk=e4d788b70fca52e2) — Abdulla Al Arif Investment
+- 📍 **Location:** Dubai, DU, United Arab Emirates
+- 💰 **Salary:** $10k–$12k/mo
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-11
+
+### [Mechanical Engineer](https://ae.indeed.com/viewjob?jk=7685c6028a29f659) — Alnaqeeb Electrical and Mechanical Works
+- 📍 **Location:** Dubai, DU, United Arab Emirates
+- 💰 **Salary:** $6000/mo
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-08
+
+### [Design Engineer](https://ae.indeed.com/viewjob?jk=2cbe7b3a9b568887) — Kerala Swad Restaurant LLC
+- 📍 **Location:** Dubai, DU, United Arab Emirates
+- 💰 **Salary:** $3000–$4000/mo
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-11
+
+### [Principal / Associate Mechanical Design Engineer – Data Centres & Mission Critical](https://ae.indeed.com/viewjob?jk=292b06739af8b8f1) — WSP
+- 📍 **Location:** Dubai, DU, United Arab Emirates
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-11
+
+### [Manufacturing Engineering Project Coordinator (Aerospace) Dubai, UAE](https://ae.indeed.com/viewjob?jk=24387beaf5e51666) — SEGULA Technologies
+- 📍 **Location:** Dubai, DU, United Arab Emirates
+- **Work mode:** On-site
+- **Job type:** fulltime, contract
+- 🕒 **Posted:** 2026-12-11
+
+### [Senior Mechanical Engineer](https://ae.indeed.com/viewjob?jk=c7936f4656797078) — Ayana Properties
+- 📍 **Location:** Dubai, DU, United Arab Emirates
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-11
