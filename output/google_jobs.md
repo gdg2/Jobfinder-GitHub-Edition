@@ -1,5 +1,5 @@
 # 🔎 Google Jobs — Mechanical Engineering Roles
-*Last updated: 2026-12-15 02:31 UTC*
+*Last updated: 2026-12-16 02:34 UTC*
 
 **0 new role(s)** since last run · 20 total in last 168h
 
