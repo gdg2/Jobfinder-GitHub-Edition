@@ -1,57 +1,60 @@
 # 🟦 Indeed — Mechanical Engineering Roles
-*Last updated: 2026-12-17 20:47 UTC*
+*Last updated: 2026-12-18 10:49 UTC*
 
-**9 new role(s)** since last run · 68 total in last 168h
+**9 new role(s)** since last run · 63 total in last 168h
 
-### [Junior / Medior Mechanical Engineer](https://nl.indeed.com/viewjob?jk=ccfb313648a690ac) — Bilfinger
+### [Junior / Medior Mechanical Engineer](https://nl.indeed.com/viewjob?jk=6d85898cb6a492d4) — Bilfinger NL
 - 📍 **Location:** Groningen, GR, Netherlands
 - **Work mode:** On-site
 - 🕒 **Posted:** 2026-12-17
 
-### [Senior Mechanical Engineer (R&D Engineer)](https://nl.indeed.com/viewjob?jk=a07aee8d1304c72e) — NX Filtration
-- 📍 **Location:** Hengelo OV, OV, Netherlands
+### [Manufacturing Process Engineer](https://nl.indeed.com/viewjob?jk=9fe80fe8f1d4e7df) — GKN Aerospace
+- 📍 **Location:** Papendrecht, ZH, Netherlands
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-17
+- 🕒 **Posted:** 2026-12-18
 
-### [Junior Mechanical Engineer](https://nl.indeed.com/viewjob?jk=c9f5aea3f0d814b0) — Bilfinger NL
-- 📍 **Location:** Schiedam, ZH, Netherlands
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-11
-
-### [mechanical engineer](https://nl.indeed.com/viewjob?jk=7d6656a4d6b95bdb) — BOM ENGINEERING
-- 📍 **Location:** Oud Gastel, NB, Netherlands
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-17
-
-### [Process Engineer](https://nl.indeed.com/viewjob?jk=d2cfa37752a6f4ff) — Neways Electronics International NV
-- 📍 **Location:** Echt, LI, Netherlands
+### [System Design Engineer III - Electron Optics](https://nl.indeed.com/viewjob?jk=8c44f823f9ea1ffc) — Thermo Fisher Scientific
+- 📍 **Location:** Eindhoven, NB, Netherlands
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-17
+- 🕒 **Posted:** 2026-12-15
 
-### [Maintenance Engineer](https://nl.indeed.com/viewjob?jk=51d732b497402cf2) — Danone
-- 📍 **Location:** Zoetermeer, ZH, Netherlands
-- 💰 **Salary:** $62k–$74k/yr
+### [Maintenance Engineer II](https://nl.indeed.com/viewjob?jk=d337da790b034b54) — Nobian
+- 📍 **Location:** Delfzijl, GR, Netherlands
+- 💰 **Salary:** $62k–$90k/yr
 - **Work mode:** On-site
-- **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-17
 
-### [Lead Mechanical Engineer](https://ae.indeed.com/viewjob?jk=47103ee1a6d11731) — Egis Group
+### [Mechanical Engineer - UAE National](https://ae.indeed.com/viewjob?jk=37e3caae252a5769) — Genius HRTech Dubai
 - 📍 **Location:** Dubai, DU, United Arab Emirates
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-16
+- 🕒 **Posted:** 2026-12-18
 
-### [Electromechanical Engineer](https://ae.indeed.com/viewjob?jk=c035c80f34b85dff) — BIN SHABIB GROUP
+### [MEP Design Engineer](https://ae.indeed.com/viewjob?jk=19f39885a0699b9d) — ASAP Interiors and Mep LLC
+- 📍 **Location:** Dubai, DU, United Arab Emirates
+- 💰 **Salary:** $2000–$10k/mo
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-18
+
+### [Acoustic Design Engineer/Consultant](https://ae.indeed.com/viewjob?jk=3da4bcf18e9932cb) — FSK & Partners
+- 📍 **Location:** Dubai, DU, United Arab Emirates
+- 💰 **Salary:** $1/mo
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-15
+
+### [SENIOR HVAC ENGINEER- HIGH-RISE TOWER](https://ae.indeed.com/viewjob?jk=072d70d08566edd7) — CARAWAN ELECTRICAL & MECHANICAL WORKS LLC
 - 📍 **Location:** Dubai, DU, United Arab Emirates
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-11
+- 🕒 **Posted:** 2026-12-12
 
-### [Electrical & Electronics Maintenance Engineer](https://ae.indeed.com/viewjob?jk=3873d0cff83d154d) — Global Surfaces FZE
-- 📍 **Location:** Jebel Ali Freezone, DU, United Arab Emirates
-- 💰 **Salary:** $4000–$5000/mo
+### [Structural Design Engineer](https://ae.indeed.com/viewjob?jk=6712138466faaf84) — Radhe group
+- 📍 **Location:** Dubai, DU, United Arab Emirates
+- 💰 **Salary:** $4000–$8000/mo
 - **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-14
+- **Job type:** contract
+- 🕒 **Posted:** 2026-12-17
