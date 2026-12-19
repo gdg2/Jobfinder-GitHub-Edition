@@ -1,33 +1,28 @@
 # 🟦 Indeed — Mechanical Engineering Roles
-*Last updated: 2026-12-19 10:19 UTC*
+*Last updated: 2026-12-19 15:36 UTC*
 
-**5 new role(s)** since last run · 56 total in last 168h
+**4 new role(s)** since last run · 57 total in last 168h
 
-### [Mechanical Engineer](https://nl.indeed.com/viewjob?jk=624fcb11df53c73c) — Airbus
-- 📍 **Location:** Leiden, ZH, Netherlands
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-18
-
-### [Staff Equipment Maintenance Engineer – Module Line](https://nl.indeed.com/viewjob?jk=f144055b71dacc50) — Tesla
+### [Staff Equipment Maintenance Engineer – Pack Line](https://nl.indeed.com/viewjob?jk=59cc124560621160) — Tesla
 - 📍 **Location:** Tilburg, NB, Netherlands
 - **Work mode:** On-site
 - 🕒 **Posted:** 2026-12-18
 
-### [Staff Process Engineer, Battery Module & Pack](https://nl.indeed.com/viewjob?jk=07c9867f095f9e4a) — Tesla
-- 📍 **Location:** Tilburg, NB, Netherlands
+### [Mechanical Engineer](https://ae.indeed.com/viewjob?jk=38f4ad2c3a91ee2f) — crossbow ventures
+- 📍 **Location:** Dubai, DU, United Arab Emirates
 - **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-16
+
+### [Mechanical Engineer](https://ae.indeed.com/viewjob?jk=a4a3382cb368acbc) — Orbiton Electromechanical LLC
+- 📍 **Location:** Dubai, DU, United Arab Emirates
+- 💰 **Salary:** $4000–$5000/mo
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-16
+
+### [Senior Mechanical Designer](https://ae.indeed.com/viewjob?jk=14a5abc03338d0a0) — Gilani Mobility
+- 📍 **Location:** Dubai, DU, United Arab Emirates
+- 💰 **Salary:** $5000/mo
+- **Work mode:** On-site
+- **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-18
-
-### [Mechanical Engineer](https://ae.indeed.com/viewjob?jk=44f89ea720d3c468) — TALENT SPARK HR
-- 📍 **Location:** Dubai, DU, United Arab Emirates
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-19
-
-### [HVAC Engineer](https://ae.indeed.com/viewjob?jk=84cf289363ea19be) — Al Sidra Technical Services LLC
-- 📍 **Location:** Dubai, DU, United Arab Emirates
-- 💰 **Salary:** $5000–$7000/mo
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-19
