@@ -1,53 +1,59 @@
 # 🟦 Indeed — Mechanical Engineering Roles
-*Last updated: 2026-12-21 12:21 UTC*
+*Last updated: 2026-12-21 23:15 UTC*
 
-**8 new role(s)** since last run · 58 total in last 168h
+**9 new role(s)** since last run · 58 total in last 168h
 
-### [Staff Equipment Maintenance Engineer – Pack Line](https://nl.indeed.com/viewjob?jk=59cc124560621160) — Tesla
-- 📍 **Location:** Tilburg, NB, Netherlands
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-18
-
-### [Staff Equipment Maintenance Engineer – Module Line](https://nl.indeed.com/viewjob?jk=f144055b71dacc50) — Tesla
-- 📍 **Location:** Tilburg, NB, Netherlands
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-18
-
-### [Mechanical Engineer](https://ae.indeed.com/viewjob?jk=6561f9e1e452e600) — Flamingo City Building Contracting
-- 📍 **Location:** Dubai, DU, United Arab Emirates
-- 💰 **Salary:** $10k/mo
-- **Work mode:** On-site
-- **Job type:** fulltime, contract
-- 🕒 **Posted:** 2026-12-21
-
-### [Female Electrical Engineer & Male Mechanical Engineer](https://ae.indeed.com/viewjob?jk=5de82a645e6c794d) — ACE Techno Fire Fighting Co LLC
-- 📍 **Location:** Dubai, DU, United Arab Emirates
-- 💰 **Salary:** $2300–$3000/mo
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-21
-
-### [Mechanical Engineer](https://ae.indeed.com/viewjob?jk=e16ce42538fb2f59) — Advance Alpha Electromechanical Works LLC
-- 📍 **Location:** Jebel Ali, DU, United Arab Emirates
-- 💰 **Salary:** $2000/mo
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-19
-
-### [Mechanical Engineer](https://ae.indeed.com/viewjob?jk=c23d9251520c519e) — AIRLINK INTERNATIONAL
-- 📍 **Location:** Dubai, DU, United Arab Emirates
-- 💰 **Salary:** $7000–$10k/mo
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-16
-
-### [Electrical Design Engineer](https://ae.indeed.com/viewjob?jk=2a36c011895e1e46) — Nad Al Shiba Engineering Consultants
-- 📍 **Location:** Dubai, DU, United Arab Emirates
+### [Lead Mechanical Engineer](https://nl.indeed.com/viewjob?jk=bb2c469c33a40dbc) — Aerolift Industrials B.V.
+- 📍 **Location:** Barneveld, GE, Netherlands
+- 💰 **Salary:** $4500–$7000/mo
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-21
 
-### [Senior Mechanical Designer](https://ae.indeed.com/viewjob?jk=14a5abc03338d0a0) — Gilani Mobility
-- 📍 **Location:** Dubai, DU, United Arab Emirates
-- 💰 **Salary:** $5000/mo
+### [Mechanical Project Engineer](https://nl.indeed.com/viewjob?jk=4050e9352af8ff39) — TTA - ISO
+- 📍 **Location:** Bleskensgraaf, ZH, Netherlands
+- **Work mode:** On-site
+- **Job type:** parttime, fulltime
+- 🕒 **Posted:** 2026-12-21
+
+### [Maintenance Engineer - Dredging](https://nl.indeed.com/viewjob?jk=f8b14f192ecef6aa) — Boskalis
+- 📍 **Location:** Papendrecht, ZH, Netherlands
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-18
+- 🕒 **Posted:** 2026-12-21
+
+### [System Design Engineer III - Electron Optics](https://nl.indeed.com/viewjob?jk=8c44f823f9ea1ffc) — Thermo Fisher Scientific
+- 📍 **Location:** Eindhoven, NB, Netherlands
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-15
+
+### [Freelance Senior Process Engineer Chemie Regio West-Brabant](https://nl.indeed.com/viewjob?jk=3d424bf52d16a173) — Dosign Engineering
+- 📍 **Location:** NB, Netherlands
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-21
+
+### [Process Engineer (40 uur p/w)](https://nl.indeed.com/viewjob?jk=487edc3b3223830b) — KLK Kolb Nederland
+- 📍 **Location:** Klundert, NB, Netherlands
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-21
+
+### [Senior Chemical Process Engineer](https://nl.indeed.com/viewjob?jk=1d19c2faf7d3393d) — Ball Corporation
+- 📍 **Location:** Oss, NB, Netherlands
+- 💰 **Salary:** $69k–$98k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-21
+
+### [Maintenance Engineer E&I (1fte)](https://nl.indeed.com/viewjob?jk=ebf0d491dbe358a8) — KLK Kolb Nederland
+- 📍 **Location:** Delden, OV, Netherlands
+- 💰 **Salary:** $3400–$4700/mo
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-21
+
+### [Acoustic Design Engineer/Consultant](https://ae.indeed.com/viewjob?jk=3da4bcf18e9932cb) — FSK & Partners
+- 📍 **Location:** Dubai, DU, United Arab Emirates
+- 💰 **Salary:** $1/mo
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-15
