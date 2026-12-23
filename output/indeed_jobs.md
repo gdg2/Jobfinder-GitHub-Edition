@@ -1,65 +1,86 @@
 # 🟦 Indeed — Mechanical Engineering Roles
-*Last updated: 2026-12-23 11:50 UTC*
+*Last updated: 2026-12-23 21:35 UTC*
 
-**11 new role(s)** since last run · 58 total in last 168h
+**14 new role(s)** since last run · 66 total in last 168h
 
-### [Junior / Medior Mechanical Engineer](https://nl.indeed.com/viewjob?jk=ccfb313648a690ac) — Bilfinger
-- 📍 **Location:** Groningen, GR, Netherlands
+### [Mechanical Project Engineer RD&E · TTA-ISO Bleskensgraaf · Op locatie](https://nl.indeed.com/viewjob?jk=7444d1cd1c0d8356) — TTA - ISO
+- 📍 **Location:** Bleskensgraaf, ZH, Netherlands
 - **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-17
-
-### [Manufacturing Engineer](https://nl.indeed.com/viewjob?jk=7e656919672a098c) — ERIKS
-- 📍 **Location:** Alkmaar, NH, Netherlands
-- **Work mode:** On-site
+- **Job type:** parttime, fulltime
 - 🕒 **Posted:** 2026-12-23
 
-### [IT Business Process Engineer (AMOS)](https://nl.indeed.com/viewjob?jk=97a89a0541a71902) — OnTarget Communications
+### [MECHANICAL ENGINEER (EINDHOVEN)](https://nl.indeed.com/viewjob?jk=cd3df4ce26107708) — ACE development & engineering
+- 📍 **Location:** Eindhoven, NB, Netherlands
+- 💰 **Salary:** $3300–$6500/mo
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-23
+
+### [OE Mechanical Engineer - Passenger Tire](https://nl.indeed.com/viewjob?jk=fb8bca37ed9b01e3) — VMI Holland
+- 📍 **Location:** Netherlands
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-23
+
+### [Senior Mechanical Engineer HVAC - Building Services](https://nl.indeed.com/viewjob?jk=e5e2a40522703cbe) — Arup
 - 📍 **Location:** Amsterdam, NH, Netherlands
 - **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-23
+
+### [Process Engineer](https://nl.indeed.com/viewjob?jk=94a09bda63c76a8f) — Vlastuin Kesteren B.V.
+- 📍 **Location:** Kesteren, GE, Netherlands
+- 💰 **Salary:** $4393–$5137/mo
+- **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-23
 
-### [Logistics Process Engineer Warehousing Development](https://nl.indeed.com/viewjob?jk=a401e8503434752b) — AHOLD Delhaize
-- 📍 **Location:** Utrecht, UT, Netherlands
-- 💰 **Salary:** $5100–$6400/mo
+### [Production Process Engineer](https://nl.indeed.com/viewjob?jk=504562affa07ffb2) — ESTEPE
+- 📍 **Location:** Heesch, NB, Netherlands
 - **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-22
+- 🕒 **Posted:** 2026-12-23
 
-### [Senior Logistics Process Engineer](https://nl.indeed.com/viewjob?jk=1f7cd45c89a69073) — AHOLD Delhaize
-- 📍 **Location:** Utrecht, UT, Netherlands
-- 💰 **Salary:** $4250–$5300/mo
+### [Staff Process Engineer, Battery Module & Pack](https://nl.indeed.com/viewjob?jk=07c9867f095f9e4a) — Tesla
+- 📍 **Location:** Tilburg, NB, Netherlands
 - **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-22
+- 🕒 **Posted:** 2026-12-18
 
-### [Maintenance Engineer](https://nl.indeed.com/viewjob?jk=7a1244cb6f3d6082) — Finix Life Sciences
-- 📍 **Location:** Meppel, DR, Netherlands
+### [Mechanical Engineer](https://ae.indeed.com/viewjob?jk=ebac0108e583c293) — AECOM
+- 📍 **Location:** Dubai, DU, United Arab Emirates
 - **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-22
+- **Job type:** contract
+- 🕒 **Posted:** 2026-12-23
 
-### [Mechanical Engineer (MEP)](https://ae.indeed.com/viewjob?jk=ec21282135732376) — Wodoh Engineering Services
+### [Senior Mechanical Engineer (Design)](https://ae.indeed.com/viewjob?jk=cb3bde25760fa163) — Al Arkan Auto Parts
 - 📍 **Location:** Dubai, DU, United Arab Emirates
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-23
 
-### [Mechanical Engineer](https://ae.indeed.com/viewjob?jk=50bf2771292b0cfd) — Loft Contracting LLC
-- 📍 **Location:** Dubai, DU, United Arab Emirates
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-23
-
-### [Mechanical Engineer Site](https://ae.indeed.com/viewjob?jk=34438334ad5341e2) — EDMAC ENGINEERING CONSULTANTS
+### [Electrical AutoCAD Engineer](https://ae.indeed.com/viewjob?jk=7af7aca6860a28ca) — AWS Investment Group LLC
 - 📍 **Location:** Dubai, DU, United Arab Emirates
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-23
 
-### [Senior Mechanical Engineer (Maintenance)](https://ae.indeed.com/viewjob?jk=4781f433979c2f3c) — SYNAPSCO SDN BHD
+### [Senior Mechanical Designer](https://ae.indeed.com/viewjob?jk=14a5abc03338d0a0) — Gilani Mobility
+- 📍 **Location:** Dubai, DU, United Arab Emirates
+- 💰 **Salary:** $5000/mo
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-18
+
+### [Performance Process Engineer](https://ae.indeed.com/viewjob?jk=2dbc0845c0f164cb) — Shou'alah
+- 📍 **Location:** Dubai, DU, United Arab Emirates
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-23
+
+### [Mechanical AutoCAD Engineer](https://ae.indeed.com/viewjob?jk=064f72a02ac171bf) — AWS Investment Group LLC
 - 📍 **Location:** Dubai, DU, United Arab Emirates
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-23
 
-### [Arabic Mechanical Engineer](https://ae.indeed.com/viewjob?jk=161bd6ed6992f16e) — ARCHPIX ENGINEERING CONSULTANTS
+### [Plumbing AutoCAD Engineer](https://ae.indeed.com/viewjob?jk=86a62f8b789e0541) — AWS Investment Group LLC
 - 📍 **Location:** Dubai, DU, United Arab Emirates
 - **Work mode:** On-site
 - **Job type:** fulltime
