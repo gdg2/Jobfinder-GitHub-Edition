@@ -1,42 +1,28 @@
 # 🟦 Indeed — Mechanical Engineering Roles
-*Last updated: 2026-12-25 11:47 UTC*
+*Last updated: 2026-12-25 21:36 UTC*
 
-**6 new role(s)** since last run · 59 total in last 168h
+**4 new role(s)** since last run · 55 total in last 168h
 
-### [Maintenance Engineer - Dredging](https://nl.indeed.com/viewjob?jk=f8b14f192ecef6aa) — Boskalis
-- 📍 **Location:** Papendrecht, ZH, Netherlands
+### [Power and HVAC Engineer](https://nl.indeed.com/viewjob?jk=575f08304ca2da13) — Spektrum
+- 📍 **Location:** Brunssum, LI, Netherlands
 - **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-21
+- 🕒 **Posted:** 2026-12-22
 
-### [IT Business Process Engineer (AMOS) - Aviation](https://nl.indeed.com/viewjob?jk=97a89a0541a71902) — OnTarget Communications
-- 📍 **Location:** Amsterdam, NH, Netherlands
+### [Staff Process Engineer, Battery Module & Pack](https://nl.indeed.com/viewjob?jk=07c9867f095f9e4a) — Tesla
+- 📍 **Location:** Tilburg, NB, Netherlands
 - **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-23
+- 🕒 **Posted:** 2026-12-18
 
-### [HVAC Design Engineer](https://ae.indeed.com/viewjob?jk=2742a86a281f5602) — BENAIR TRADING CO LLC
-- 📍 **Location:** Dubai, DU, United Arab Emirates
+### [Mechanical Design & Site Engineer](https://ae.indeed.com/viewjob?jk=f8d1e6643c2cc487) — THE CODE DESIGN & FITOUT
+- 📍 **Location:** Dubai Healthcare City, DU, United Arab Emirates
+- 💰 **Salary:** $5000–$6000/mo
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-25
 
-### [Mechanical Engineer](https://ae.indeed.com/viewjob?jk=6561f9e1e452e600) — Flamingo City Building Contracting
-- 📍 **Location:** Dubai, DU, United Arab Emirates
-- 💰 **Salary:** $10k/mo
-- **Work mode:** On-site
-- **Job type:** fulltime, contract
-- 🕒 **Posted:** 2026-12-21
-
-### [Electromechanical Engineer](https://ae.indeed.com/viewjob?jk=d4c4edf08b863196) — Team Safety Consultants & Training LLC
-- 📍 **Location:** Dubai, DU, United Arab Emirates
-- 💰 **Salary:** $2500/mo
+### [Mechanical Design & Site Engineer](https://ae.indeed.com/viewjob?jk=5aa6e36029e09ed4) — THE CODE DESIGN AND FIT-OUT
+- 📍 **Location:** Dubai Healthcare City, DU, United Arab Emirates
+- 💰 **Salary:** $5000–$6000/mo
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-24
-
-### [Plumbing AutoCAD Engineer](https://ae.indeed.com/viewjob?jk=86a62f8b789e0541) — AWS Investment Group LLC
-- 📍 **Location:** Dubai, DU, United Arab Emirates
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-23
+- 🕒 **Posted:** 2026-12-25
