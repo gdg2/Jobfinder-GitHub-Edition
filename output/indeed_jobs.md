@@ -1,31 +1,28 @@
 # 🟦 Indeed — Mechanical Engineering Roles
-*Last updated: 2026-12-30 12:17 UTC*
+*Last updated: 2026-12-30 22:29 UTC*
 
-**4 new role(s)** since last run · 40 total in last 168h
+**4 new role(s)** since last run · 33 total in last 168h
 
-### [Mechanical Engineer Design Services](https://nl.indeed.com/viewjob?jk=bc94b12a7b2287cb) — Huisman Equipment
-- 📍 **Location:** Schiedam, ZH, Netherlands
-- 💰 **Salary:** $3360–$4800/mo
+### [Critical Electrical & Mechanical Engineer- customer operations support](https://nl.indeed.com/viewjob?jk=90daf9f0352dffba) — Equinix
+- 📍 **Location:** Enschede, OV, Netherlands
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-30
+
+### [Mechanical Engineer](https://nl.indeed.com/viewjob?jk=ea22fff579960a65) — Bw-engineering
+- 📍 **Location:** Berkel en Rodenrijs, ZH, Netherlands
+- 💰 **Salary:** $3000–$4600/mo
+- **Work mode:** On-site
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-29
+
+### [HVAC Engineer](https://ae.indeed.com/viewjob?jk=2391119691e404af) — DEOW INTERNATIONAL
+- 📍 **Location:** Dubai, DU, United Arab Emirates
+- 💰 **Salary:** $12k–$18k/mo
 - **Work mode:** On-site
 - **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-30
 
-### [Coördinator Industrial Engineering – Veldhoven](https://nl.indeed.com/viewjob?jk=20876178c8d263d3) — Andra Tech Group
-- 📍 **Location:** Veldhoven, NB, Netherlands
-- 💰 **Salary:** $4000–$6000/mo
-- **Work mode:** On-site
-- **Job type:** parttime, fulltime
-- 🕒 **Posted:** 2026-12-24
-
-### [Mechanical Engineer (HVAC & Plumbing)](https://ae.indeed.com/viewjob?jk=a8b1dd471628a211) — Q 5 Arch Engineering Consultancies
-- 📍 **Location:** Dubai, DU, United Arab Emirates
-- 💰 **Salary:** $6000–$9000/mo
-- **Work mode:** On-site
-- **Job type:** fulltime, contract
-- 🕒 **Posted:** 2026-12-30
-
-### [Senior Mechanical Engineer](https://ae.indeed.com/viewjob?jk=c1c905f0cfabc367) — Imperial Group Pty Ltd
+### [Electrical Design Engineer - Revit](https://ae.indeed.com/viewjob?jk=2f0c249de919e17f) — SD (Middle East) LLC
 - 📍 **Location:** Dubai, DU, United Arab Emirates
 - **Work mode:** On-site
-- **Job type:** fulltime
 - 🕒 **Posted:** 2026-12-30
