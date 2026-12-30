@@ -1,35 +1,31 @@
 # 🟦 Indeed — Mechanical Engineering Roles
-*Last updated: 2026-12-29 22:25 UTC*
+*Last updated: 2026-12-30 12:17 UTC*
 
-**5 new role(s)** since last run · 46 total in last 168h
+**4 new role(s)** since last run · 40 total in last 168h
 
-### [Senior Mechanical Engineer](https://nl.indeed.com/viewjob?jk=d1142e0b928c4fa6) — HGG
-- 📍 **Location:** Wieringerwerf, NH, Netherlands
-- 💰 **Salary:** $3500–$5549/mo
+### [Mechanical Engineer Design Services](https://nl.indeed.com/viewjob?jk=bc94b12a7b2287cb) — Huisman Equipment
+- 📍 **Location:** Schiedam, ZH, Netherlands
+- 💰 **Salary:** $3360–$4800/mo
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-29
+- 🕒 **Posted:** 2026-12-30
 
-### [Senior Mechanical Engineer](https://nl.indeed.com/viewjob?jk=1d168e3a6804100a) — Optics11
-- 📍 **Location:** Amsterdam-Zuidoost, NH, Netherlands
+### [Coördinator Industrial Engineering – Veldhoven](https://nl.indeed.com/viewjob?jk=20876178c8d263d3) — Andra Tech Group
+- 📍 **Location:** Veldhoven, NB, Netherlands
+- 💰 **Salary:** $4000–$6000/mo
 - **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-29
+- **Job type:** parttime, fulltime
+- 🕒 **Posted:** 2026-12-24
 
-### [Manager Maintenance Engineer](https://nl.indeed.com/viewjob?jk=82035a5410c0679f) — Tata Steel
-- 📍 **Location:** IJmuiden, NH, Netherlands
-- 💰 **Salary:** $4443.92–$8622.08/mo
+### [Mechanical Engineer (HVAC & Plumbing)](https://ae.indeed.com/viewjob?jk=a8b1dd471628a211) — Q 5 Arch Engineering Consultancies
+- 📍 **Location:** Dubai, DU, United Arab Emirates
+- 💰 **Salary:** $6000–$9000/mo
 - **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-29
+- **Job type:** fulltime, contract
+- 🕒 **Posted:** 2026-12-30
 
-### [Cluster Maintenance Engineer](https://ae.indeed.com/viewjob?jk=4d1b01602f751092) — NH Collection Ibn Battuta Hotel
+### [Senior Mechanical Engineer](https://ae.indeed.com/viewjob?jk=c1c905f0cfabc367) — Imperial Group Pty Ltd
 - 📍 **Location:** Dubai, DU, United Arab Emirates
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-29
-
-### [Cluster Maintenance Engineer](https://ae.indeed.com/viewjob?jk=1e1c7c1c17173681) — บริษัท ไมเนอร์ อินเตอร์เนชั่นแนล จำกัด (มหาชน)
-- 📍 **Location:** Dubai, DU, United Arab Emirates
-- **Work mode:** On-site
-- **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-29
+- 🕒 **Posted:** 2026-12-30
